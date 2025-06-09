@@ -137,6 +137,7 @@ fn parse_80211_mgt(data: &[u8]) {
                             error!("发送失败: {}", err);
                             err
                         });
+                    let response = response.unwrap();
                     info!("status: {}, text: {}", response.status(), response.text().unwrap());  
 
                 } else {
